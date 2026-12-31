@@ -1,44 +1,66 @@
-# Hi there, I'm Kirill 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/hero-light.svg" />
+    <img alt="Kirill (zwarder) terminal profile" src="https://raw.githubusercontent.com/klawisha012/klawisha012/output/hero-dark.svg" width="840" />
+  </picture>
+</p>
+
+### `$ ls -la ~/projects`
+
+| Repository | Stack | Visibility | Description |
+| :--- | :--- | :--- | :--- |
+| **[`agentsync`](https://github.com/klawisha012/agentsync)** | `Go` | `public` | Canonical configuration & rules manager for AI agents (Claude Code, Claude Desktop, Antigravity) |
+| **[`poe2-craft-profit`](https://github.com/klawisha012/poe2-craft-profit)** | `Go` | `public` | PoE 2 crafting margin calculator with live `poe.ninja` rates, trade connector & Go Monte Carlo simulator |
+| **[`warframe-tools`](https://github.com/klawisha012/warframe-tools)** | `Rust` | `public` | Modular Rust workspace for telemetry, spatial navigation, memory inspection & automation |
+| **[`skills`](https://github.com/klawisha012/skills)** | `Shell` | `public` | Reusable AI agent skills collection (`npx skills add klawisha012/skills`) |
+| `trisad` | `Go / Next.js / SQL` | `private` | Full-stack product catalog & admin platform (Next.js, Go/Echo, PostgreSQL) |
+| `eve-bot` | `C#` | `private` | Windows desktop automation client for EVE Online |
+
+### `$ cat ~/.stack`
+
+**Languages**
+
+<p align="left">
+  <img alt="Python" src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599C" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=DEA584" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8" />
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=4EAA25" />
+</p>
+
+**Infrastructure & DevOps**
+
+<p align="left">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5" />
+  <img alt="GitLab CI" src="https://img.shields.io/badge/GitLab_CI-161b22?style=flat-square&logo=gitlab&logoColor=FC6D26" />
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=009639" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" />
+</p>
+
+### `$ gh stats --live`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flowseal/Flowseal/refs/heads/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/stats-light.svg" />
+    <img alt="klawisha012 GitHub live stats" src="https://raw.githubusercontent.com/klawisha012/klawisha012/output/stats-dark.svg" width="840" />
+  </picture>
 </p>
 
-### 🛠 Skills & Technologies
-
-#### **Languages**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
-
-#### **Infrastructure & DevOps**
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klawisha012/klawisha012/output/snake-light.svg" />
+    <img alt="klawisha012 contribution grid snake" src="https://raw.githubusercontent.com/klawisha012/klawisha012/output/snake-dark.svg" />
+  </picture>
 </p>
 
 ---
 
-### 🚀 About Me
-- 🔭 **Focus:** backend development, system programming, and cloud-native infrastructure.
-- ⚙️ **Currently working with:** Containerization and CI/CD pipelines.
-- 🌱 **Learning:** Deep diving into Rust and advanced Kubernetes orchestration.
-- 💬 **Ask me about:** Automation, Linux environments, and building scalable systems.
-
-### 📊 GitHub Stats
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=klawisha012&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=klawisha012&layout=compact&theme=tokyonight&langs_count=6" />
+  <a href="https://t.me/zwarder">
+    <img alt="Telegram @zwarder" src="https://img.shields.io/badge/Telegram-@zwarder-161b22?style=flat-square&logo=telegram&logoColor=2CA5E0&labelColor=0d1117" />
+  </a>
 </p>
-
----
-
-### 📫 Connect with me
-[<img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />](https://t.me/zwarder)
