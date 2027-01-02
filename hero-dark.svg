@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="Kirill (zwarder) terminal profile">
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .title { font-size: 12px; fill: #8b949e; }
+    .dim { font-size: 11px; fill: #6e7681; }
+    .micro { font-size: 11px; fill: #8b949e; }
+    .cmd { font-size: 13px; }
+    .key { font-size: 13px; font-weight: 700; fill: #58a6ff; }
+    .val { font-size: 13px; }
+    .prompt { font-size: 12px; }
+    .status { font-size: 11px; fill: #8b949e; }
+    .blink { animation: blink 1.1s step-end infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+  <defs>
+    <clipPath id="hero-clip-dark">
+      <rect x="1" y="1" width="838" height="268" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="838" height="268" rx="10" ry="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g clip-path="url(#hero-clip-dark)">
+    <rect x="1" y="1" width="838" height="34" fill="#1c2128"/>
+  </g>
+  <line x1="1" y1="35" x2="839" y2="35" stroke="#30363d" stroke-width="1"/>
+  <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="420" y="22" text-anchor="middle" class="mono title">kirill@zwarder — zsh</text>
+  <text x="820" y="22" text-anchor="end" class="mono dim">~/profile</text>
+  <rect x="28" y="54" width="188" height="152" rx="8" ry="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <path d="M56 84 L82 104 L56 124" fill="none" stroke="#3fb950" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="94" y="118" width="28" height="6" rx="2" fill="#58a6ff" class="blink"/>
+  <line x1="44" y1="142" x2="200" y2="142" stroke="#21262d" stroke-width="1"/>
+  <text x="44" y="160" class="mono micro">host: github.com</text>
+  <text x="44" y="176" class="mono micro">shell: zsh</text>
+  <text x="44" y="192" class="mono micro">stack: go · rust · py</text>
+  <circle cx="36" cy="224" r="4" fill="#3fb950" class="pulse"/>
+  <text x="48" y="228" class="mono status">online · klawisha012</text>
+  <line x1="240" y1="54" x2="240" y2="248" stroke="#21262d" stroke-width="1"/>
+  <text x="264" y="72" class="mono cmd"><tspan fill="#3fb950" font-weight="700">zwarder@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">fastfetch --profile</tspan></text>
+  <line x1="264" y1="84" x2="812" y2="84" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="264" y="108" class="mono key">user</text>
+  <text x="368" y="108" class="mono val" fill="#e6edf3">Kirill (zwarder)</text>
+  <text x="264" y="132" class="mono key">focus</text>
+  <text x="368" y="132" class="mono val" fill="#e6edf3">Backend · Systems Programming · Cloud-Native</text>
+  <text x="264" y="156" class="mono key">working</text>
+  <text x="368" y="156" class="mono val" fill="#e6edf3">Containerization · CI/CD · AI Agent Tooling</text>
+  <text x="264" y="180" class="mono key">learning</text>
+  <text x="368" y="180" class="mono val" fill="#e6edf3">Rust · Advanced Kubernetes Orchestration</text>
+  <text x="264" y="204" class="mono key">ask me</text>
+  <text x="368" y="204" class="mono val" fill="#e6edf3">Automation · Linux · Scalable Systems</text>
+  <text x="264" y="228" class="mono key">contact</text>
+  <text x="368" y="228" class="mono val" fill="#3fb950">t.me/zwarder</text>
+  <text x="264" y="252" class="mono prompt"><tspan fill="#3fb950" font-weight="700">zwarder@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan></text>
+  <rect x="394" y="240" width="7" height="14" rx="1" fill="#3fb950" class="blink"/>
+</svg>
